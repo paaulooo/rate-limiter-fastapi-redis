@@ -1,0 +1,8 @@
+
+*requests.http*
+.env
+*__pycache__*
+*.pyc
+*.pyo
+__pycache__/
+.venv/
